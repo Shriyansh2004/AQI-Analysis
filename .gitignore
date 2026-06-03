@@ -1,0 +1,8 @@
+.venv
+.idea/
+city_day.csv
+city_hour.csv
+requirements.txt
+station_day.csv
+station_hour.csv
+stations.csv
